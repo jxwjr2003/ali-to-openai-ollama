@@ -1,0 +1,5 @@
+dashscope
+flask
+python-dotenv
+requests
+tenacity
